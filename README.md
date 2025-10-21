@@ -1,4 +1,4 @@
-### yo-connect
+# yo-connect
 A file sharing mini application to share the files over the same network.  
 
   Just clone the repo and double click on the ```share.bat``` file, and you are done.  
